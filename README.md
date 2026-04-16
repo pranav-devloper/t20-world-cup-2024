@@ -1,1 +1,1 @@
-# t20-world-cup-2024
+# T20-world-cup-2024
